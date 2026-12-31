@@ -1,0 +1,16 @@
+{
+  "name": "AgroNep — एग्रोनेपाल",
+  "short_name": "AgroNep",
+  "description": "Smart Agriculture. Better Farming. Nepali farmer support & information platform.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9F8",
+  "theme_color": "#2e7d32",
+  "icons": [
+    {
+      "src": "/leaf.svg",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
